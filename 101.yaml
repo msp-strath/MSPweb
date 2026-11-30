@@ -76,7 +76,8 @@ talks:
   institute: MSP
   insturl: ''
   title: SnocTrees
-  abstract: ''
+  abstract: |
+    Snoc-lists are reverse lists where new elements are filled in from the back of the list, rather than from the front. When lifting sampling of a probability distribution from a type to lists over that type, we naturally encounter the need for snoc-lists as accumulators. We introduce snoc-trees as a generalisation of snoc-lists, we present their associated fold rule via an initial algebra formalisation, and we show their use via the lifting of a sampling algorithm to more general inductive types. Joint work with Fredrik Nordvall Forsberg and Neil Ghani.
   location: LT619
   material: []
 
