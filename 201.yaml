@@ -5,7 +5,7 @@ usual:
   usualBuilding: "Livingstone Tower"
 
 literature:
-- status: reading
+- status: have-read
   suggestedBy: Emma Tye/Jack Heaney
   title: "Call-By-Push-Value in Coq: Operational, Equational, and Denotational Theory"
   authors:
@@ -17,7 +17,7 @@ literature:
   - doi: "10.1145/3293880.3294097"
   date: '2026-11-30T15:00:00Z'
 
-- status: to-read
+- status: reading
   suggestedBy: Bob Atkey
   title: Monads and Effects 
   authors:
@@ -26,6 +26,7 @@ literature:
   - Eugenio Moggi
   material:
   - doi: '10.1007/3-540-45699-6_2'
+  date: '2026-12-08T15:00:00Z'
 
 - status: reading
   suggestedBy: Vikraman Choudhury
