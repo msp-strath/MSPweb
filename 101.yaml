@@ -64,8 +64,11 @@ talks:
   speakerurl: ''
   institute: MSP
   insturl: ''
-  title: Concurrency
-  abstract: ''
+  title: How to Fill Polygons
+  abstract: |
+    For over a year, Rin, Fred, and I have been developing a large body of formalised univalent mathematics in Cubical Agda. Much of this work involves constructing higher-dimensional paths, for which Cubical Agda provides the primitive hcomp operation, which computes the missing lid of an open box. In practice, hcomp is too low-level to use directly, and we started accumulating ad-hoc pasting lemmas for various shapes in our library's prelude, with recurring disagreements about what to call them.
+
+    Recently, while refactoring our proofs, we thought of a naming and pasting scheme that appears to work uniformly for 2-dimensional polygons, and we started wondering whether the scheme can be given a precise mathematical justification, which is what I will talk about. This talk is not about our research itself, but about how an argument over the names of lemmas led us to some interesting mathematics, in particular Connes' cyclic category Λ.
   location: LT619
   material: []
 
