@@ -6,6 +6,17 @@ usual:
 
 talks:
 - tag: Talk
+  date: '2026-12-15T15:00:00Z'
+  speaker: Vikraman Choudhury, Rin Liu, Axel Ljungström, Emma Tye
+  speakerurl: ''
+  institute: MSP
+  insturl: ''
+  title: Lightning Talks
+  abstract: ''
+  location: LT619
+  material: []
+
+- tag: Talk
   date: '2026-11-03T15:00:00Z'
   speaker: Emma Tye
   speakerurl: ''
@@ -47,7 +58,7 @@ talks:
   locationurl: ''
   description: ''
 
-- tag: Talk
+- tag: CancelledTalk
   date: '2026-12-15T15:00:00Z'
   speaker: Bob Atkey
   speakerurl: ''
